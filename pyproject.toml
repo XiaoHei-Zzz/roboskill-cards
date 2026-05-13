@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboskill-cards"
+version = "0.1.0"
+description = "Model Cards for Robot Skills: validate, render, and publish reusable robot skill cards."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "RoboSkill Cards contributors" }
+]
+keywords = ["robotics", "embodied-ai", "robot-learning", "lerobot", "skill-cards"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/XiaoHei-Zzz/roboskill-cards"
+Issues = "https://github.com/XiaoHei-Zzz/roboskill-cards/issues"
+
+[project.scripts]
+roboskill = "roboskill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

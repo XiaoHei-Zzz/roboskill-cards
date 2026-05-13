@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f4f7fb"/>
+  <rect x="70" y="72" width="760" height="376" rx="20" fill="#ffffff" stroke="#d9deea"/>
+  <text x="112" y="132" font-family="Segoe UI, Arial" font-size="38" font-weight="700" fill="#172033">push-button</text>
+  <text x="112" y="174" font-family="Segoe UI, Arial" font-size="22" fill="#5d6678">franka-panda / end-effector delta</text>
+  <rect x="576" y="210" width="92" height="92" rx="46" fill="#d94b4b"/>
+  <rect x="668" y="242" width="72" height="28" rx="14" fill="#b73737"/>
+  <path d="M292 318 C356 260 430 248 570 254" fill="none" stroke="#14776f" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="292" cy="318" r="30" fill="#14776f"/>
+  <text x="112" y="396" font-family="Segoe UI, Arial" font-size="20" fill="#172033">success_rate 0.86 | mean_time_s 4.2</text>
+</svg>

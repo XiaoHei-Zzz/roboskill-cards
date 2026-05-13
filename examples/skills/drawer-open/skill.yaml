@@ -1,0 +1,36 @@
+version: "0.1"
+development_stage: "0.1"
+name: drawer-open
+summary: Pull a drawer handle until the drawer reaches a target opening distance.
+embodiment:
+  robot: franka-panda
+  control: impedance-cartesian
+  gripper: parallel-jaw
+task:
+  type: articulated object manipulation
+  description: Approach the handle, close the gripper, and pull along the drawer axis.
+inputs:
+  observation: rgb, depth, proprioception
+  language: open the top drawer
+outputs:
+  action: cartesian twist plus gripper command
+  rate_hz: 20
+datasets:
+  - robocasa-style/drawer-open-demo
+metrics:
+  success_rate: 0.68
+  episodes: 60
+  final_open_distance_cm: 18.4
+assets:
+  demo: assets/demo.svg
+failure_modes:
+  - handle pose estimate drifts during contact
+  - pull direction is not aligned with the drawer rail
+limitations:
+  - no force sensor requirement is encoded in schema 0.1
+  - metric values are illustrative for schema demonstration
+references:
+  - https://github.com/ARISE-Initiative/robocasa
+repro_steps:
+  - roboskill validate skill.yaml
+  - roboskill render skill.yaml --out card.html

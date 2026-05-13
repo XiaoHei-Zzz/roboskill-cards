@@ -1,0 +1,36 @@
+version: "0.1"
+development_stage: "0.1"
+name: pick-and-place
+summary: Pick a tabletop object and place it into a marked bin.
+embodiment:
+  robot: xarm-7
+  control: joint-position
+  gripper: parallel-jaw
+task:
+  type: tabletop manipulation
+  description: Grasp one object from the table and release it inside the bin.
+inputs:
+  observation: wrist-rgb, overhead-rgb, proprioception
+  language: put the cube into the bin
+outputs:
+  action: 7 joint targets plus gripper open close
+  rate_hz: 15
+datasets:
+  - local/pick-place-demonstrations
+metrics:
+  success_rate: 0.74
+  episodes: 80
+  grasp_success_rate: 0.81
+assets:
+  demo: assets/demo.svg
+failure_modes:
+  - grasp closes before stable contact
+  - object collides with bin rim during placement
+limitations:
+  - single object class in this example card
+  - metric values are illustrative for schema demonstration
+references:
+  - https://github.com/huggingface/lerobot
+repro_steps:
+  - roboskill validate skill.yaml
+  - roboskill render skill.yaml --out card.html

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f4f7fb"/>
+  <rect x="70" y="72" width="760" height="376" rx="20" fill="#ffffff" stroke="#d9deea"/>
+  <text x="112" y="132" font-family="Segoe UI, Arial" font-size="38" font-weight="700" fill="#172033">mobile-nav-to-object</text>
+  <text x="112" y="174" font-family="Segoe UI, Arial" font-size="22" fill="#5d6678">turtlebot-class / differential-drive</text>
+  <rect x="210" y="232" width="456" height="150" rx="14" fill="#eef2f6" stroke="#d9deea"/>
+  <circle cx="278" cy="330" r="28" fill="#14776f"/>
+  <rect x="570" y="252" width="52" height="88" rx="10" fill="#4d76c7"/>
+  <path d="M278 330 C360 260 462 296 570 296" fill="none" stroke="#14776f" stroke-width="14" stroke-linecap="round" stroke-dasharray="24 16"/>
+  <text x="112" y="396" font-family="Segoe UI, Arial" font-size="20" fill="#172033">success_rate 0.62 | spl 0.44</text>
+</svg>

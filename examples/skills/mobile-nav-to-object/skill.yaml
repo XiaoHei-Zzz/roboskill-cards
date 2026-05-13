@@ -1,0 +1,36 @@
+version: "0.1"
+development_stage: "0.1"
+name: mobile-nav-to-object
+summary: Navigate a mobile robot to a named object in a room-scale scene.
+embodiment:
+  robot: turtlebot-class
+  control: differential-drive
+  sensors: rgbd-camera, wheel-odometry
+task:
+  type: language-conditioned navigation
+  description: Reach a target object category without collision.
+inputs:
+  observation: egocentric-rgbd, odometry
+  language: go to the blue chair
+outputs:
+  action: linear velocity and angular velocity
+  rate_hz: 5
+datasets:
+  - local/mobile-nav-scenes
+metrics:
+  success_rate: 0.62
+  episodes: 100
+  spl: 0.44
+assets:
+  demo: assets/demo.svg
+failure_modes:
+  - target object is confused with a visually similar object
+  - local planner oscillates in narrow doorway
+limitations:
+  - semantic map assumptions are not standardized in schema 0.1
+  - metric values are illustrative for schema demonstration
+references:
+  - https://github.com/haosulab/ManiSkill
+repro_steps:
+  - roboskill validate skill.yaml
+  - roboskill render skill.yaml --out card.html

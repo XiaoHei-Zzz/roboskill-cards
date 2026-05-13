@@ -1,0 +1,37 @@
+version: "0.1"
+development_stage: "0.1"
+name: push-button
+summary: Press a visible button with a parallel-jaw robot arm.
+embodiment:
+  robot: franka-panda
+  control: end-effector-delta
+  gripper: parallel-jaw
+task:
+  type: contact-rich manipulation
+  description: Move to the button and press until the target activates.
+inputs:
+  observation: rgb, depth, proprioception
+  language: press the red button
+outputs:
+  action: 7d end-effector delta plus gripper command
+  rate_hz: 10
+datasets:
+  - local/push-button-demo
+  - lerobot-style/push-button-v0
+metrics:
+  success_rate: 0.86
+  episodes: 50
+  mean_time_s: 4.2
+assets:
+  demo: assets/demo.svg
+failure_modes:
+  - contact occurs too high on the button face
+  - approach stalls when the button is partially occluded
+limitations:
+  - metadata example only
+  - metric values are illustrative for schema demonstration
+references:
+  - https://github.com/huggingface/lerobot
+repro_steps:
+  - roboskill validate skill.yaml
+  - roboskill render skill.yaml --out card.html

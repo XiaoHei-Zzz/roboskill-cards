@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f4f7fb"/>
+  <rect x="70" y="72" width="760" height="376" rx="20" fill="#ffffff" stroke="#d9deea"/>
+  <text x="112" y="132" font-family="Segoe UI, Arial" font-size="38" font-weight="700" fill="#172033">drawer-open</text>
+  <text x="112" y="174" font-family="Segoe UI, Arial" font-size="22" fill="#5d6678">franka-panda / impedance-cartesian</text>
+  <rect x="500" y="248" width="230" height="134" rx="12" fill="#d9deea" stroke="#5d6678"/>
+  <rect x="446" y="282" width="230" height="84" rx="10" fill="#ffffff" stroke="#5d6678"/>
+  <rect x="488" y="318" width="84" height="16" rx="8" fill="#14776f"/>
+  <path d="M396 326 L486 326" stroke="#14776f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M420 300 L396 326 L420 352" fill="none" stroke="#14776f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="396" font-family="Segoe UI, Arial" font-size="20" fill="#172033">success_rate 0.68 | open_distance_cm 18.4</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f4f7fb"/>
+  <rect x="70" y="72" width="760" height="376" rx="20" fill="#ffffff" stroke="#d9deea"/>
+  <text x="112" y="132" font-family="Segoe UI, Arial" font-size="38" font-weight="700" fill="#172033">pick-and-place</text>
+  <text x="112" y="174" font-family="Segoe UI, Arial" font-size="22" fill="#5d6678">xarm-7 / joint-position</text>
+  <rect x="562" y="318" width="180" height="86" rx="12" fill="#d9deea" stroke="#5d6678"/>
+  <rect x="236" y="322" width="68" height="68" rx="10" fill="#d3a641"/>
+  <path d="M270 322 C360 210 496 210 628 318" fill="none" stroke="#14776f" stroke-width="16" stroke-linecap="round" stroke-dasharray="28 18"/>
+  <circle cx="270" cy="322" r="22" fill="#14776f"/>
+  <text x="112" y="396" font-family="Segoe UI, Arial" font-size="20" fill="#172033">success_rate 0.74 | grasp_success_rate 0.81</text>
+</svg>
